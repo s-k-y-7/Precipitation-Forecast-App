@@ -127,8 +127,6 @@ Keep documentation consistent with the actual implementation.
 - Keep the GitHub remote configuration intact.
 - Verify the working tree before committing and pushing.
 
-Preserve the original Codex session log. It must remain unedited for submission.
-
 ## 11. Agent Behaviour
 
 - Inspect relevant existing code and documentation before making changes.
